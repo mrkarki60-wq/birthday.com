@@ -1,0 +1,656 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+}
+
+.box-0 {
+    height: 280px;
+    width: 400px;
+    background-color: pink;
+    position: relative;
+    z-index: 1;
+    justify-content: center;
+    align-items: center;
+    bottom: 20px;
+}
+
+.one {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12rem;
+    font-weight: 900;
+    font-family: Verdana, sans-serif;
+    opacity: 0;
+    animation: one 2s 8s;
+}
+ 
+@keyframes one {
+    100% {
+        opacity: 1;
+    }
+}
+
+.two {
+    position: relative;
+    z-index: 3;
+    bottom: 15rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12rem;
+    font-weight: 900;
+    font-family: Verdana, sans-serif;
+    opacity: 0;
+    animation: two 2s 9.5s;
+}
+
+@keyframes two {
+    100% {
+        opacity: 1;
+    }
+}
+
+.three {
+    position: relative;
+    z-index: 4;
+    bottom: 29rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12rem;
+    font-weight: 900;
+    font-family: Verdana, sans-serif;
+    opacity: 0;
+    animation: three 2s 11s;
+}
+
+@keyframes three {
+    100% {
+        opacity: 1;
+    }
+}
+
+.four {
+    position: relative;
+    z-index: 5;
+    bottom: 44rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12rem;
+    font-weight: 900;
+    font-family: Verdana, sans-serif;
+    opacity: 0;
+    animation: four 2s 12s;
+}
+
+@keyframes four {
+    100% {
+        opacity: 1;
+    }
+}
+
+.bd {
+    height: 20rem;
+    width: 20rem;
+    position: relative;
+    z-index: 5;
+    bottom: 57rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    background-image: url(happy\ birthday.gif);
+    background-size: cover;
+    animation: birthday 2s 16s forwards;
+}
+
+@keyframes birthday {
+    100% {
+        opacity: 1;
+    }
+}
+
+.written-tag {
+     height: 4rem;
+     width: 8rem;
+     font-size: larger;
+     font-family: sans-serif;
+     font-weight: bolder;
+     position: relative;
+     z-index: 5;
+     top: 2rem;
+     left: 7rem;
+     opacity: 0;
+     animation: count-down1  3s 7s forwards;
+}
+
+@keyframes count-down1 {
+    100% {
+        opacity: 1;
+    }
+}
+
+
+.flame {
+    height: 40px;
+    width: 35px;
+    background-size: cover;
+    position: relative;
+    right: 3px;
+    top: 74px;
+    animation: burn 7.9s 7s;
+    z-index: 1;
+}
+
+@keyframes burn {
+    100% {
+        background-image: url(flame.webp);
+    }
+}
+
+.smoke {
+    height: 80px;
+    width: 30px;
+    background-size: cover;
+    position: relative;
+    /* right: 3px;
+    bottom: 3rem; */
+    animation: blow 2s 14.7s forwards;
+    z-index: -1;
+    margin-left: 5.2rem;
+    bottom: 5px;
+}
+
+@keyframes blow {
+    100% {
+        background-image: url(smoke.webp);
+    }
+}
+
+
+.box-1 {
+    height: 700px;
+    width: 592px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.block1 {
+    height: 45px;
+    width: 200px;
+    background-color: rgb(133, 10, 10);
+    border-radius: 5px;
+    overflow: hidden;
+    position: relative;
+    bottom: 400px;
+    transform: center;
+    animation: down1 0.2s ease-in 5s forwards, 
+                long1 0.5s ease-in-out 5s forwards;
+}
+
+@keyframes down1 {
+
+    100%{
+        bottom: 4px;
+    }
+}
+
+@keyframes long1 {
+
+    50% {
+        height: 15px;
+        transform: scaleX(1);
+    }
+
+    60% {
+        height: 20px;
+        transform: scaleX(1.2);
+    }
+
+    80% {
+        height: 25px;
+        transform: scaleX(1.6);
+    }
+
+    90% {
+        height: 30px;
+        transform: scaleX(1.4);
+    }
+
+    95% {
+        height: 35px;
+        transform: scaleX(1.2);
+    }
+
+    100% {
+        height: 45px;
+        transform: scaleX(1);
+    }
+}
+
+.block2 {
+    height: 15px;
+    width: 200px;
+    background-color: aliceblue;
+    border-radius: 2px;
+    position: relative;
+    bottom: 400px;
+    animation: down2 0.2s ease-in 4s forwards, 
+                long2 0.5s ease-in-out 4s forwards;
+}
+
+@keyframes down2 {
+
+    100%{
+        bottom: 4px;
+    }
+}
+
+@keyframes long2 {
+
+    50% {
+        height: 4px;
+        transform: scaleX(1);
+    }
+
+    60% {
+        height: 7px;
+        transform: scaleX(1.2);
+    }
+
+    80% {
+        height: 10px;
+        transform: scaleX(1.6);
+    }
+
+    90% {
+        height: 12px;
+        transform: scaleX(1.4);
+    }
+
+    95% {
+        height: 14px;
+        transform: scaleX(1.2);
+    }
+
+    100% {
+        height: 15px;
+        transform: scaleX(1);
+    }
+}
+
+.block3 {
+    height: 45px;
+    width: 200px;
+    background-color: rgb(133, 10, 10);
+    border-radius: 5px;
+    position: relative;
+    bottom: 400px;
+    animation: down3 0.2s ease-in 3s forwards, 
+                long3 0.5s ease-in-out 3s forwards;
+}
+
+@keyframes down3 {
+
+    100%{
+        bottom: 4px;
+    }
+}
+
+@keyframes long3 {
+
+    50% {
+        height: 15px;
+        transform: scaleX(1);
+    }
+
+    60% {
+        height: 20px;
+        transform: scaleX(1.2);
+    }
+
+    80% {
+        height: 25px;
+        transform: scaleX(1.6);
+    }
+
+    90% {
+        height: 30px;
+        transform: scaleX(1.4);
+    }
+
+    95% {
+        height: 35px;
+        transform: scaleX(1.2);
+    }
+
+    100% {
+        height: 45px;
+        transform: scaleX(1);
+    }
+}
+
+.block4 {
+    height: 15px;
+    width: 200px;
+    background-color: aliceblue;
+    border-radius: 2px;
+    position: relative;
+    bottom: 400px;
+    animation: down4 0.2s ease-in 2s forwards, 
+                long4 0.5s ease-in-out 2s forwards;
+}
+
+@keyframes down4 {
+
+    100%{
+        bottom: 4px;
+    }
+}
+
+@keyframes long4 {
+
+    50% {
+        height: 4px;
+        transform: scaleX(1);
+    }
+
+    60% {
+        height: 7px;
+        transform: scaleX(1.2);
+    }
+
+    80% {
+        height: 10px;
+        transform: scaleX(1.6);
+    }
+
+    90% {
+        height: 12px;
+        transform: scaleX(1.4);
+    }
+
+    95% {
+        height: 14px;
+        transform: scaleX(1.2);
+    }
+
+    100% {
+        height: 15px;
+        transform: scaleX(1);
+    }
+}
+
+.block5 {
+    height: 45px;
+    width: 200px;
+    background-color: rgb(133, 10, 10);
+    border-radius: 5px;
+    position: relative;
+    bottom: 400px;
+    animation: down5 0.2s ease-in 1s forwards,
+                long5 0.5s ease-in-out 1s forwards;
+}
+
+@keyframes down5 {
+
+    100%{
+        bottom: 4px;
+    }
+}
+
+@keyframes long5 { 
+
+    50% {
+        height: 15px;
+        transform: scaleX(1);
+    }
+
+    60% {
+        height: 20px;
+        transform: scaleX(1.2);
+    }
+
+    80% {
+        height: 25px;
+        transform: scaleX(1.6);
+    }
+
+    90% {
+        height: 30px;
+        transform: scaleX(1.4);
+    }
+
+    95% {
+        height: 35px;
+        transform: scaleX(1.2);
+    }
+
+    100% {
+        height: 45px;
+        transform: scaleX(1);
+    }
+}
+
+
+.block0 {
+    height: 40px;
+    width: 10px;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-left: 5.7rem;
+    position: relative;
+    bottom: 300px;
+    animation: down0 0.2s ease-in 6s forwards,
+                long0 0.5s ease-in-out 6s forwards;
+}
+
+@keyframes down0 {
+
+    100%{
+        bottom: 4px;
+    }
+}
+
+@keyframes long0 {
+
+    50% {
+        width: 10px;
+        height: 10px;
+    }
+
+    60% {
+        width: 10px;
+        height: 25px;
+    }
+
+    80% {
+        width: 10px;
+        height: 30px;
+    }
+
+    100% {
+        width: 10px;
+        height: 40px;
+    }
+}
+
+.color1 {
+    height: 10px;
+    background-color: crimson;
+}
+
+.happy-birthday {
+    height: 48.5rem;
+    background-image: url(tulip.gif);
+    background-size: cover;
+    position: relative;
+    z-index: 8;
+    animation: slide 3s ease-in-out 16s forwards;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+}
+
+@keyframes slide {
+
+    0% {
+        width: 1px;
+        opacity: 1;
+    }
+
+    100% {
+        width: 90rem;
+        opacity: 1;
+    }
+}
+
+.page {
+    height: 80%;
+    width: 90%;
+    background-color: rgb(251, 201, 210);
+    display: flex;
+    animation: open1 2s 19s forwards;
+    opacity: 0;
+    position: absolute;
+    z-index: 1;
+}
+
+@keyframes open1 {
+    100% {
+        width: 90%;
+        opacity: 1;
+    }
+}
+
+.pic {
+    height: 100%;
+    background-image: url(bear.gif);
+    background-size: cover;
+    animation: open2 2s 20s forwards;
+    opacity: 0;
+}
+
+@keyframes open2 {
+    100% {
+        width: 50%;
+        opacity: 1;
+    }
+}
+
+.written {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: xx-large;
+    font-family: monospace;
+    animation: open3 2s 21s forwards;
+    opacity: 0;
+}
+
+@keyframes open3 {
+    100% {
+        width: 50%;
+        opacity: 1;
+    }
+}
+
+.btn {
+    height: 100px;
+    width: 400px;
+    color: rgb(14, 197, 175);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    border-radius: 50px;
+    background-image: url(tulip\ pic.png);  
+    background-position: center;
+    background-size: contain;
+    margin-top: 6rem; 
+    animation: open4 2s 22s forwards;
+    opacity: 0;
+}
+
+@keyframes open4 {
+    100% {
+        width: 400px;
+        opacity: 1;
+    }
+}
+
+.btn:hover {
+    background-image: url(tulip.gif);  
+    background-position: center;
+    background-size: contain;
+    cursor: pointer;
+    box-shadow: 1px 5px 25px 35px rgb(255, 98, 213);
+}
+
+.message {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(251, 201, 210);
+    display: flex;
+    position: absolute;
+    left: 20px;
+    opacity: 0;
+    flex-direction: row-reverse;
+}
+
+.word {
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row-reverse;
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+}
+
+.pic1 {
+    height: 100%;
+    background-image: url(IMG_1261.jpg);
+    background-size: cover;
+    animation: open4 2s 20s forwards;
+    opacity: 0;
+}
+
+@keyframes open4 {
+    100% {
+        width: 50%;
+        opacity: 1;
+    }
+}
+
+
+
+
+
+
+
+
+
+

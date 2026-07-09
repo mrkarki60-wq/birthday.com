@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.btn {
+    height: 775px;
+    width: 96rem;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    position: absolute ;
+    transition-timing-function: ease-in;
+
+}
+
+
+
+.btn1 {
+    height: 100px;
+    width: 400px;
+    color: rgb(14, 197, 175);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    border-radius: 50px;
+    background-image: url(tulip\ pic.png);  
+    background-position: center;
+    background-size: contain;
+
+}
+
+.btn1:hover {
+    background-image: url(tulip.gif);  
+    background-position: center;
+    background-size: contain;
+    cursor: pointer;
+    box-shadow: 1px 5px 25px 35px rgb(255, 98, 213);
+}
